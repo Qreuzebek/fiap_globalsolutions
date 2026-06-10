@@ -1,3 +1,38 @@
+## Integrantes
+
+- Henrique Abreu
+# FIAP - Faculdade de Informática e Administração Paulista
+
+<p align="center">
+<a href= "https://www.fiap.com.br/"><img src="assets/logo-fiap.png" alt="FIAP - Faculdade de Informática e Admnistração Paulista" border="0" width=40% height=40%></a>
+</p>
+
+<br>
+
+
+## Nome do grupo 
+Henrique Abreu
+
+## 👨‍🎓 Integrantes: 
+- <a href="https://www.linkedin.com/in/henrique-abreu-95044555/">Henrique Abreu</a>
+
+## Link do vídeo do trabalho 
+https://www.youtube.com/watch?v=uo69U2eS4zk
+
+## 👩‍🏫 Professores:
+### Tutor(a) 
+- <a href="https://www.linkedin.com/company/inova-fusca">Andre Godoi</a>
+### Coordenador(a)
+- <a href="https://www.linkedin.com/in/sabrina-otoni-22525519b/">Sabrina Otoni</a>
+
+
+## 📋 Histórico de lançamentos
+Versão 1 - FeirApp 1.0
+
+    * 
+* 0.1.0 - 09/06/2026
+    *
+
 # FeirApp — Global Solutions 2026.1
 
 Plataforma de inteligência geoespacial que conecta mercadores e compradores do mercado de rua brasileiro.
@@ -38,41 +73,6 @@ O FeirApp resolve um problema simples: mercadores não sabem onde há demanda, e
 pip install pandas matplotlib scikit-learn reportlab
 jupyter notebook FeirApp_GS2026.ipynb
 ```
-
-## Integrantes
-
-- Henrique Abreu
-# FIAP - Faculdade de Informática e Administração Paulista
-
-<p align="center">
-<a href= "https://www.fiap.com.br/"><img src="assets/logo-fiap.png" alt="FIAP - Faculdade de Informática e Admnistração Paulista" border="0" width=40% height=40%></a>
-</p>
-
-<br>
-
-# Importação e consulta de dados - Oracle SQL Developer
-
-## Nome do grupo
-
-## 👨‍🎓 Integrantes: 
-- <a href="https://www.linkedin.com/in/henrique-abreu-95044555/">Henrique Abreu</a>
-
-## Link do vídeo do trabalho 
-[https://youtu.be/vH4Vfy3NjXk](https://www.youtube.com/watch?v=uo69U2eS4zk)
-
-## 👩‍🏫 Professores:
-### Tutor(a) 
-- <a href="https://www.linkedin.com/company/inova-fusca">Andre Godoi</a>
-### Coordenador(a)
-- <a href="https://www.linkedin.com/in/sabrina-otoni-22525519b/">Sabrina Otoni</a>
-
-
-## 📋 Histórico de lançamentos
-
-
-    * 
-* 0.1.0 - 09/06/2026
-    *
 
 ## 📋 Licença
 

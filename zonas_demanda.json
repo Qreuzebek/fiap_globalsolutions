@@ -1,0 +1,23 @@
+[
+  {
+    "zona": 1,
+    "lat": -23.562,
+    "lng": -46.698,
+    "total": 3,
+    "categoria_top": "hortifruti"
+  },
+  {
+    "zona": 2,
+    "lat": -23.5543,
+    "lng": -46.6623,
+    "total": 3,
+    "categoria_top": "gastronomia"
+  },
+  {
+    "zona": 3,
+    "lat": -23.5495,
+    "lng": -46.6863,
+    "total": 6,
+    "categoria_top": "artesanal"
+  }
+]
